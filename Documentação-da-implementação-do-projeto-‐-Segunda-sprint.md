@@ -12,9 +12,12 @@ Para criar o frontend, foi utilizado o framework React, com os arquivos CSS send
 
 ## Integração
 Para integrar o frontend e o backend, foram utilizadas requisições HTTP, através do uso da API 'fetch', nativa do JavaScript, onde são passadas como argumento (para os métodos 'POST' e 'PATCH', criação e atualização, respectivamente) e como resposta ('GET', ler do banco de dados) arquivos JSON.
-Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema):
 
+## Divisão de tarefas
+Para a realização das atividades do grupo
 # Features implementadas nesta sprint
+Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema).
+
 ## Login/Autenticação
 O frontend desta feature está implementado no arquivo `Login.js`, que acessa o endpoint `POST /login` mandando como argumento as informações de email e senha fornecidas no formulário. O backend utiliza o sistema de autenticação Rails com sessões persistentes. Com isso, o usuário insere suas credenciais (email e senha), o sistema checa se estas informações estão corretas de acordo com os dados armazenados, e caso o login tenha sucesso, retorna os dados do usuário autenticado, persiste a sessão via cookies, e redireciona baseado no tipo de usuário (admin ou estudante) para as respectivas interfaces do sistema. 
 
@@ -33,5 +36,9 @@ O frontend desta feature está implementado no arquivo `AnswerForm.js`, que util
 ## Visualização/Gerenciamento de templates
 O frontend desta feature está implementado no arquivo `Templates.js`, acessando as endpoints `GET/PUT/DELETE`, e o backend fornece CRUD completo para Template, como citado anteriormente. Com isso, um admin logado consegue visualizar todos os templates, acessar ações de edição e exclusão através de ícones, e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
 
+## Visualização/ Geração de Relatórios de Formulários
+O frontend desta feature possui uma estrutura básica no arquivo `Resultados.js` onde os formulários são exibidos, acessando o backend através da rota e o backend já implementa o endpoint `GET /formularios/report/excel` para gerar relatórios Excel com todas as respostas dos formulários. Com isso, um admin consegue acessar a tela de resultados, visualizar formulários criados e gerar arquivos Excel com dados completos incluindo questões, respostas e informações de formulários.
+
+## Gerar relatório de resultados
 
 
