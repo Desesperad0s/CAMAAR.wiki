@@ -74,6 +74,7 @@ O backend desta feature está implementado no `DataImportController`, utilizando
 Além das features iniciadas e descritas acima, começamos a desenvolver as seguintes features:
 
 ## Edição/exclusão de template
+
 Pontos da história: 5
 Já foram criados os métodos no backend para edição e exclusão de um template, além do fluxo básico no frontend, sendo necessário fazer a integração (já foram criados os testes unitários para estas rotas no backend). Além disso, a ação de excluir um template já foi implementada.
 
