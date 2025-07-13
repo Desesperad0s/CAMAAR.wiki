@@ -21,10 +21,10 @@ O frontend desta feature está implementado no arquivo `Login.js`, que acessa o 
 ## Admin criar template para formulários
 O frontend desta página está no arquivo `AnswerForm.js`, que acessa o endpoint de criação do Template ('POST'), e o backend cuida da lógica de criação/validação. Com isso, ao adentrar esta página, um admin logado consegue criar um template, adicionado perguntas e podendo criar perguntas de múltipla escolha, e, ao salvar, este template é salvo no banco de dados para futura utilização. 
 
-## Criação de Formulários a partir de Templates
+## Criação de formulários a partir de Templates
 O frontend desta feature está no arquivo `AdminCreateForm.js` como um modal, acessando o endpoint  `POST /formularios/create_with_questions`. O backend  processa a criação de vários formulários (um template sendo associada a várias turmas). Com isso, um admin logado consegue selecionar um template, marcar múltiplas turmas, e ao clicar em "Criar Formulários", o sistema processa a criação de um formulário individual para cada turma selecionada, aplicando todas as questões do template escolhido e salvando os relacionamentos no banco de dados.
 
-##Estudante visualizar o questionário para responder
+## Estudante visualizar o questionário para responder
 O frontend desta feature está implementado no arquivo `AvailableForms.js`, acessando o backend através dos endpoints (`GET /user/turmas` e `GET /turmas/:id/formularios`) para buscar formulários filtrados por usuário logado (busca as turmas do usuário e os formulários destas turmas). Com isso, um estudante consegue visualizar todos os formulários pendentes e navegar diretamente para responder clicando no formulário desejado.
 
 ## Estudante responder formulário
