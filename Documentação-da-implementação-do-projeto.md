@@ -27,7 +27,7 @@ O frontend desta feature está no arquivo `AdminCreateForm.js` como um modal, ac
 ## Estudante responder formulário
 O frontend desta feature está implementado no arquivo `AnswerForm.js`, que utiliza os endpoints do backend para buscar formulários, questões e alternativas pela API do nosso projeto. O id do formulário é passado através da URL da página, permitindo com que o sistema busque este formulário através da endpoint de 'GET' no controller de Formulário no backend, mostrando as questões desse formulário na tela (múltipla escolha ou questões abertas), exibindo também informações sobre a disciplina e semestre que este formulário se refere, permitindo com que o usuário salve a resposta que será salva no banco de dados (vale a pena ressaltar que as informações do usuário não são atreladas à resposta, para fins de privacidade).
 
-##Gerenciamento de templates
+## Gerenciamento de templates
 O frontend desta feature está implementado no arquivo `Templates.js`, acessando as endpoints `GET/PUT/DELETE`, e o backend fornece CRUD completo para Template, como citado anteriormente. Com isso, um admin logado consegue visualizar todos os templates, acessar ações de edição e exclusão através de ícones, e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
 
 
