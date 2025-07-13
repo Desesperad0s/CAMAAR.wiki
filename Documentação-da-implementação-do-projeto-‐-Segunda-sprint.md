@@ -37,8 +37,6 @@ O frontend desta feature está implementado no arquivo `AnswerForm.js`, que util
 O frontend desta feature está implementado no arquivo `Templates.js`, acessando as endpoints `GET/PUT/DELETE`, e o backend fornece CRUD completo para Template, como citado anteriormente. Com isso, um admin logado consegue visualizar todos os templates, acessar ações de edição e exclusão através de ícones, e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
 
 ## Visualização/ Geração de Relatórios de Formulários
-O frontend desta feature possui uma estrutura básica no arquivo `Resultados.js` onde os formulários são exibidos, acessando o backend através da rota e o backend já implementa o endpoint `GET /formularios/report/excel` para gerar relatórios Excel com todas as respostas dos formulários. Com isso, um admin consegue acessar a tela de resultados, visualizar formulários criados e gerar arquivos Excel com dados completos incluindo questões, respostas e informações de formulários.
-
-## Gerar relatório de resultados
+O frontend desta feature está arquivo `Resultados.js` onde os formulários são exibidos, acessando o backend através da rota e o backend já implementa o endpoint `GET /formularios/report/excel` para gerar relatórios Excel com todas as respostas dos formulários. Com isso, um admin consegue acessar a tela de resultados, visualizar formulários criados e gerar arquivos Excel com dados completos incluindo questões, respostas e informações de formulários.
 
 
