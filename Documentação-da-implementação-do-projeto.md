@@ -12,7 +12,7 @@ Para criar o frontend, foi utilizado o framework React, com os arquivos CSS send
 
 ## Integração
 Para integrar o frontend e o backend, foram utilizadas requisições HTTP, através do uso da API 'fetch', nativa do JavaScript, onde são passadas como argumento (para os métodos 'POST' e 'PATCH', criação e atualização, respectivamente) e como resposta ('GET', ler do banco de dados) arquivos JSON.
-Conseguimos implementar as seguintes issues para esta sprint:
+Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema):
 
 
 ## Login/Autenticação
@@ -25,11 +25,12 @@ O frontend desta página está no arquivo `AnswerForm.js`, que acessa o endpoint
 O frontend desta feature está no arquivo `AdminCreateForm.js` como um modal, acessando o endpoint  `POST /formularios/create_with_questions`. O backend  processa a criação de vários formulários (um template sendo associada a várias turmas). Com isso, um admin logado consegue selecionar um template, marcar múltiplas turmas, e ao clicar em "Criar Formulários", o sistema processa a criação de um formulário individual para cada turma selecionada, aplicando todas as questões do template escolhido e salvando os relacionamentos no banco de dados.
 
 ##Estudante visualizar o questionário para responder
+O frontend desta feature está implementado no arquivo `AvailableForms.js`, acessando o backend através dos endpoints (`GET /user/turmas` e `GET /turmas/:id/formularios`) para buscar formulários filtrados por usuário logado (busca as turmas do usuário e os formulários destas turmas). Com isso, um estudante consegue visualizar todos os formulários pendentes e navegar diretamente para responder clicando no formulário desejado.
 
 ## Estudante responder formulário
 O frontend desta feature está implementado no arquivo `AnswerForm.js`, que utiliza os endpoints do backend para buscar formulários, questões e alternativas pela API do nosso projeto. O id do formulário é passado através da URL da página, permitindo com que o sistema busque este formulário através da endpoint de 'GET' no controller de Formulário no backend, mostrando as questões desse formulário na tela (múltipla escolha ou questões abertas), exibindo também informações sobre a disciplina e semestre que este formulário se refere, permitindo com que o usuário salve a resposta que será salva no banco de dados (vale a pena ressaltar que as informações do usuário não são atreladas à resposta, para fins de privacidade).
 
-## Gerenciamento de templates
+## Visualização/Gerenciamento de templates
 O frontend desta feature está implementado no arquivo `Templates.js`, acessando as endpoints `GET/PUT/DELETE`, e o backend fornece CRUD completo para Template, como citado anteriormente. Com isso, um admin logado consegue visualizar todos os templates, acessar ações de edição e exclusão através de ícones, e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
 
 
