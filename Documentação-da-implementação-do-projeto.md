@@ -15,14 +15,16 @@ Para integrar o frontend e o backend, foram utilizadas requisições HTTP, atrav
 Conseguimos implementar as seguintes issues para esta sprint:
 
 
-
 ## Login/Autenticação
-A página de login está no arquivo '
+O frontend desta feature está implementado no arquivo `Login.js`, que acessa o endpoint `POST /login` mandando como argumento as informações de email e senha fornecidas no formulário. O backend utiliza o sistema de autenticação Rails com sessões persistentes. Com isso, o usuário insere suas credenciais (email e senha), o sistema checa se estas informações estão corretas de acordo com os dados armazenados, e caso o login tenha sucesso, retorna os dados do usuário autenticado, persiste a sessão via cookies, e redireciona baseado no tipo de usuário (admin ou estudante) para as respectivas interfaces do sistema. 
 
 ## Admin criar template para formulários
 O frontend desta página está no arquivo `AnswerForm.js`, que acessa o endpoint de criação do Template ('POST'), e o backend cuida da lógica de criação/validação. Com isso, ao adentrar esta página, um admin logado consegue criar um template, adicionado perguntas e podendo criar perguntas de múltipla escolha, e, ao salvar, este template é salvo no banco de dados para futura utilização. 
 
-##  Estudante responder formulário
+## Criação de Formulários a partir de Templates
+O frontend desta feature está no arquivo `AdminCreateForm.js` como um modal, acessando o endpoint  `POST /formularios/create_with_questions`. O backend  processa a criação de vários formulários (um template sendo associada a várias turmas). Com isso, um admin logado consegue selecionar um template, marcar múltiplas turmas, e ao clicar em "Criar Formulários", o sistema processa a criação de um formulário individual para cada turma selecionada, aplicando todas as questões do template escolhido e salvando os relacionamentos no banco de dados.
+
+## Estudante responder formulário
 O frontend desta feature está implementado no arquivo `AnswerForm.js`, que utiliza os endpoints do backend para buscar formulários, questões e alternativas pela API do nosso projeto. O id do formulário é passado através da URL da página, permitindo com que o sistema busque este formulário através da endpoint de 'GET' no controller de Formulário no backend, mostrando as questões desse formulário na tela (múltipla escolha ou questões abertas), exibindo também informações sobre a disciplina e semestre que este formulário se refere, permitindo com que o usuário salve a resposta que será salva no banco de dados (vale a pena ressaltar que as informações do usuário não são atreladas à resposta, para fins de privacidade).
 
 
