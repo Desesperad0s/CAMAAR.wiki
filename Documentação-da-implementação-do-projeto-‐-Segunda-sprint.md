@@ -56,14 +56,27 @@ Pontos da história: 2
 
 O frontend desta feature está implementado no arquivo `AnswerForm.js`, que utiliza os endpoints do backend para buscar formulários, questões e alternativas pela API do nosso projeto. O id do formulário é passado através da URL da página, permitindo com que o sistema busque este formulário através da endpoint de 'GET' no controller de Formulário no backend, mostrando as questões desse formulário na tela (múltipla escolha ou questões abertas), exibindo também informações sobre a disciplina e semestre que este formulário se refere, permitindo com que o usuário salve a resposta que será salva no banco de dados (vale a pena ressaltar que as informações do usuário não são atreladas à resposta, para fins de privacidade).
 
-## Visualização/Gerenciamento de templates
-Pontos das histórias: 2 (visualizar templates) / 5 (gerenciar template, ou seja, editar e excluir)
+## Visualização de templates
+Pontos da história: 2 
 
-O frontend desta feature está implementado no arquivo `Templates.js`, acessando as endpoints `GET/PUT/DELETE`, e o backend fornece CRUD completo para Template, como citado anteriormente. Com isso, um admin logado consegue visualizar todos os templates, acessar ações de edição e exclusão através de ícones, e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
+O frontend desta feature está implementado no arquivo `Templates.js`, acessando o endpoint `GET/`, e o backend trata da lógica da requisição para acessar todos os templates salvos no banco. Com isso, um admin logado consegue visualizar todos os templates e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
 
 ## Visualização/ Geração de Relatórios de Formulários
 Pontos das histórias: 5 (tanto para ver/gerar relatórios quanto para exportar os resultados)
 
 O frontend desta feature está arquivo `Resultados.js` onde os formulários são exibidos, acessando o backend através da rota e o backend já implementa o endpoint `GET /formularios/report/excel` para gerar relatórios Excel com todas as respostas dos formulários. Com isso, um admin consegue acessar a tela de resultados, visualizar formulários criados e gerar arquivos Excel com dados completos incluindo questões, respostas e informações de formulários.
 
+##Importar dados do SIGAA
+Pontos da história: 2
 
+O backend desta feature está implementado no `DataImportController`, utilizando os arquivos JSON de dados do SIGAA (`classes.json` e `class_members.json`) localizados na raiz do projeto. Com isso, um administrador logado consegue importar dados usando o endpoint `POST /import-data`. O sistema valida a estrutura dos arquivos JSON e processa automaticamente os discentes (criando usuários com senha padrão "padrao123"), associa todos os usuários à turma padrão (ID 1), criando automaticamente as estruturas necessárias (departamento, disciplina e turma padrão) caso não existam.
+# Features iniciadas
+Além das features iniciadas e descritas acima, começamos a desenvolver as seguintes features:
+
+## Edição/exclusão de template
+Pontos da história: 5
+Já foram criados os métodos no backend para edição e exclusão de um template, além do fluxo básico no frontend, sendo necessário fazer a integração (já foram criados os testes unitários para estas rotas no backend). Além disso, a ação de excluir um template já foi implementada.
+
+## Usuário definir senha no primeiro acesso via e-mail de cadastro
+
+Já foram definidas as rotas no backend.
