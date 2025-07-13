@@ -8,7 +8,8 @@ Foi utilizado o SQLite como nosso banco de dados, pois é a configuração padr�
 Para a criação dos CRUDs das entidades do nosso projeto, foi usado o modelo de Controller e Models do Rails, com as Controllers fornecendo as rotas e impondo as regras de negócio. Todas as rotas necessárias para desenvolver as histórias de usuário foram implementadas. Para os testes unitários do backend, foram usadas as ferramentas do RSpec, onde foram definidas Factories para fornecer os objetos necessários para testes. No diretório 'CAMAAR_backend/spec', estão testes para a Controller (testa regras de negócio), Models (simulando o comportamento da interação entre aplicação e banco de dados diretamente), e testes de Request (testa o fluxo completo da requisição HTTP). 
 
 ## Testes BDDs
-Para implementações dos testes BDDs do projeto, foi .....
+Os testes de BDD (Behavior-Driven Development) foram escritos em linguagem natural estruturada, usando o Cucumber com a sintaxe Gherkin, permitindo descrever comportamentos do sistema do ponto de vista do usuário. Cada cenário é composto por passos como "Dado", "Quando" e "Então", que são mapeados para métodos Ruby chamados *step definitions*. Esses métodos utilizam ferramentas como Capybara para simular interações com a interface e FactoryBot para criar dados de teste no banco. Assim, os testes validam se o sistema atende às regras de negócio esperadas, promovendo colaboração entre desenvolvedores, testadores e stakeholders.
+
 
 ## Frontend 
 Para criar o frontend, foi utilizado o framework React, com os arquivos CSS sendo gerados separadamente. 
