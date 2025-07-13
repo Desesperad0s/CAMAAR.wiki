@@ -15,15 +15,21 @@ Para integrar o frontend e o backend, foram utilizadas requisições HTTP, atrav
 
 ## Divisão de tarefas
 Para a realização das atividades do grupo, foram divididas tarefas da seguinte forma:
-Emerson: criação de CRUds/testes unitários para os CRUDs que criou
-Henrique: integração front-backend
-Lucas: criação de CRUDS; testes unitários; integração front-backend; configuração do Docker
-Pedro: definição do banco de dados através de migrations; integração front-backend;
-Suzana: front-end; testes BDD
+\\Emerson: criação de CRUds/testes unitários para os CRUDs que criou
+
+\\Henrique: integração front-backend
+
+\\Lucas: criação de CRUDS; testes unitários; integração front-backend; configuração do Docker
+
+\\Pedro: definição do banco de dados através de migrations; integração front-backend;
+
+\\Suzana: front-end; testes BDD
+
 # Features implementadas nesta sprint
 Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema).
 
 ## Login/Autenticação
+Pontos da história: 2
 O frontend desta feature está implementado no arquivo `Login.js`, que acessa o endpoint `POST /login` mandando como argumento as informações de email e senha fornecidas no formulário. O backend utiliza o sistema de autenticação Rails com sessões persistentes. Com isso, o usuário insere suas credenciais (email e senha), o sistema checa se estas informações estão corretas de acordo com os dados armazenados, e caso o login tenha sucesso, retorna os dados do usuário autenticado, persiste a sessão via cookies, e redireciona baseado no tipo de usuário (admin ou estudante) para as respectivas interfaces do sistema. 
 
 ## Admin criar template para formulários
