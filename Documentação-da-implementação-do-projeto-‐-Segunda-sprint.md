@@ -66,7 +66,7 @@ Pontos das histórias: 5 (tanto para ver/gerar relatórios quanto para exportar 
 
 O frontend desta feature está arquivo `Resultados.js` onde os formulários são exibidos, acessando o backend através da rota e o backend já implementa o endpoint `GET /formularios/report/excel` para gerar relatórios Excel com todas as respostas dos formulários. Com isso, um admin consegue acessar a tela de resultados, visualizar formulários criados e gerar arquivos Excel com dados completos incluindo questões, respostas e informações de formulários.
 
-##Importar dados do SIGAA
+## Importar dados do SIGAA
 Pontos da história: 2
 
 O backend desta feature está implementado no `DataImportController`, utilizando os arquivos JSON de dados do SIGAA (`classes.json` e `class_members.json`) localizados na raiz do projeto. Com isso, um administrador logado consegue importar dados usando o endpoint `POST /import-data`. O sistema valida a estrutura dos arquivos JSON e processa automaticamente os discentes (criando usuários com senha padrão "padrao123"), associa todos os usuários à turma padrão (ID 1), criando automaticamente as estruturas necessárias (departamento, disciplina e turma padrão) caso não existam.
