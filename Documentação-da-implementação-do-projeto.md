@@ -22,7 +22,7 @@ A página de login está no arquivo '
 ## Admin criar template para formulários
 O frontend desta página está no arquivo `AnswerForm.js`, que acessa o endpoint de criação do Template ('POST'), e o backend cuida da lógica de criação/validação. Com isso, ao adentrar esta página, um admin logado consegue criar um template, adicionado perguntas e podendo criar perguntas de múltipla escolha, e, ao salvar, este template é salvo no banco de dados para futura utilização. 
 
-##Estudante responder formulário
+##  Estudante responder formulário
 O frontend desta feature está implementado no arquivo `AnswerForm.js`, que utiliza os endpoints do backend para buscar formulários, questões e alternativas pela API do nosso projeto. O id do formulário é passado através da URL da página, permitindo com que o sistema busque este formulário através da endpoint de 'GET' no controller de Formulário no backend, mostrando as questões desse formulário na tela (múltipla escolha ou questões abertas), exibindo também informações sobre a disciplina e semestre que este formulário se refere, permitindo com que o usuário salve a resposta que será salva no banco de dados (vale a pena ressaltar que as informações do usuário não são atreladas à resposta, para fins de privacidade).
 
 
