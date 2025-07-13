@@ -14,7 +14,7 @@ Para criar o frontend, foi utilizado o framework React, com os arquivos CSS send
 Para integrar o frontend e o backend, foram utilizadas requisições HTTP, através do uso da API 'fetch', nativa do JavaScript, onde são passadas como argumento (para os métodos 'POST' e 'PATCH', criação e atualização, respectivamente) e como resposta ('GET', ler do banco de dados) arquivos JSON.
 Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema):
 
-
+# Features implementadas nesta sprint
 ## Login/Autenticação
 O frontend desta feature está implementado no arquivo `Login.js`, que acessa o endpoint `POST /login` mandando como argumento as informações de email e senha fornecidas no formulário. O backend utiliza o sistema de autenticação Rails com sessões persistentes. Com isso, o usuário insere suas credenciais (email e senha), o sistema checa se estas informações estão corretas de acordo com os dados armazenados, e caso o login tenha sucesso, retorna os dados do usuário autenticado, persiste a sessão via cookies, e redireciona baseado no tipo de usuário (admin ou estudante) para as respectivas interfaces do sistema. 
 
