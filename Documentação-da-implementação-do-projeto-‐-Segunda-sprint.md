@@ -15,39 +15,52 @@ Para integrar o frontend e o backend, foram utilizadas requisições HTTP, atrav
 
 ## Divisão de tarefas
 Para a realização das atividades do grupo, foram divididas tarefas da seguinte forma:
-\\Emerson: criação de CRUds/testes unitários para os CRUDs que criou
+Emerson: criação de CRUds/testes unitários para os CRUDs que criou
 
-\\Henrique: integração front-backend
+Henrique: integração front-backend
 
-\\Lucas: criação de CRUDS; testes unitários; integração front-backend; configuração do Docker
+Lucas: criação de CRUDS; testes unitários; integração front-backend; configuração do Docker
 
-\\Pedro: definição do banco de dados através de migrations; integração front-backend;
+Pedro: definição do banco de dados através de migrations; integração front-backend;
 
-\\Suzana: front-end; testes BDD
+Suzana: front-end; testes BDD
 
 # Features implementadas nesta sprint
 Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema).
 
-## Login/Autenticação
+## Login/Autenticação 
 Pontos da história: 2
+
 O frontend desta feature está implementado no arquivo `Login.js`, que acessa o endpoint `POST /login` mandando como argumento as informações de email e senha fornecidas no formulário. O backend utiliza o sistema de autenticação Rails com sessões persistentes. Com isso, o usuário insere suas credenciais (email e senha), o sistema checa se estas informações estão corretas de acordo com os dados armazenados, e caso o login tenha sucesso, retorna os dados do usuário autenticado, persiste a sessão via cookies, e redireciona baseado no tipo de usuário (admin ou estudante) para as respectivas interfaces do sistema. 
 
 ## Admin criar template para formulários
+Pontos da história: 3
+
 O frontend desta página está no arquivo `AnswerForm.js`, que acessa o endpoint de criação do Template ('POST'), e o backend cuida da lógica de criação/validação. Com isso, ao adentrar esta página, um admin logado consegue criar um template, adicionado perguntas e podendo criar perguntas de múltipla escolha, e, ao salvar, este template é salvo no banco de dados para futura utilização. 
 
-## Criação de formulários a partir de Templates
+## Admin criar formulários a partir de Templates
+Pontos da história: 2
+
 O frontend desta feature está no arquivo `AdminCreateForm.js` como um modal, acessando o endpoint  `POST /formularios/create_with_questions`. O backend  processa a criação de vários formulários (um template sendo associada a várias turmas). Com isso, um admin logado consegue selecionar um template, marcar múltiplas turmas, e ao clicar em "Criar Formulários", o sistema processa a criação de um formulário individual para cada turma selecionada, aplicando todas as questões do template escolhido e salvando os relacionamentos no banco de dados.
 
 ## Estudante visualizar o questionário para responder
+Pontos da história: 2
+
 O frontend desta feature está implementado no arquivo `AvailableForms.js`, acessando o backend através dos endpoints (`GET /user/turmas` e `GET /turmas/:id/formularios`) para buscar formulários filtrados por usuário logado (busca as turmas do usuário e os formulários destas turmas). Com isso, um estudante consegue visualizar todos os formulários pendentes e navegar diretamente para responder clicando no formulário desejado.
 
 ## Estudante responder formulário
+Pontos da história: 2
+
 O frontend desta feature está implementado no arquivo `AnswerForm.js`, que utiliza os endpoints do backend para buscar formulários, questões e alternativas pela API do nosso projeto. O id do formulário é passado através da URL da página, permitindo com que o sistema busque este formulário através da endpoint de 'GET' no controller de Formulário no backend, mostrando as questões desse formulário na tela (múltipla escolha ou questões abertas), exibindo também informações sobre a disciplina e semestre que este formulário se refere, permitindo com que o usuário salve a resposta que será salva no banco de dados (vale a pena ressaltar que as informações do usuário não são atreladas à resposta, para fins de privacidade).
 
 ## Visualização/Gerenciamento de templates
+Pontos das histórias: 2 (visualizar templates) / 5 (gerenciar template, ou seja, editar e excluir)
+
 O frontend desta feature está implementado no arquivo `Templates.js`, acessando as endpoints `GET/PUT/DELETE`, e o backend fornece CRUD completo para Template, como citado anteriormente. Com isso, um admin logado consegue visualizar todos os templates, acessar ações de edição e exclusão através de ícones, e criar novos templates através do botão de adição (+) que integra com o `CriarTemplateModal`, detalhado na documentação de criação de templates.
 
 ## Visualização/ Geração de Relatórios de Formulários
+Pontos das histórias: 5 (tanto para ver/gerar relatórios quanto para exportar os resultados)
+
 O frontend desta feature está arquivo `Resultados.js` onde os formulários são exibidos, acessando o backend através da rota e o backend já implementa o endpoint `GET /formularios/report/excel` para gerar relatórios Excel com todas as respostas dos formulários. Com isso, um admin consegue acessar a tela de resultados, visualizar formulários criados e gerar arquivos Excel com dados completos incluindo questões, respostas e informações de formulários.
 
 
