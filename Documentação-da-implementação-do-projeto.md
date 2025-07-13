@@ -11,6 +11,7 @@ Para a criação dos CRUDs das entidades do nosso projeto, foi usado o modelo de
 Para criar o frontend, foi utilizado o framework React, com os arquivos CSS sendo gerados separadamente. 
 
 ## Integração
+Para integrar o frontend e o backend, foram utilizadas requisições HTTP, através do uso da API 'fetch', nativa do JavaScript, onde são passadas como argumento (para os métodos 'POST' e 'PATCH', criação e atualização, respectivamente) e como resposta ('GET', ler do banco de dados) arquivos JSON.
 Conseguimos implementar as seguintes issues para esta sprint:
 
 
