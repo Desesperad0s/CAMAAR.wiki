@@ -14,7 +14,12 @@ Para criar o frontend, foi utilizado o framework React, com os arquivos CSS send
 Para integrar o frontend e o backend, foram utilizadas requisições HTTP, através do uso da API 'fetch', nativa do JavaScript, onde são passadas como argumento (para os métodos 'POST' e 'PATCH', criação e atualização, respectivamente) e como resposta ('GET', ler do banco de dados) arquivos JSON.
 
 ## Divisão de tarefas
-Para a realização das atividades do grupo
+Para a realização das atividades do grupo, foram divididas tarefas da seguinte forma:
+Emerson: criação de CRUds/testes unitários para os CRUDs que criou
+Henrique: integração front-backend
+Lucas: criação de CRUDS; testes unitários; integração front-backend; configuração do Docker
+Pedro: definição do banco de dados através de migrations; integração front-backend;
+Suzana: front-end; testes BDD
 # Features implementadas nesta sprint
 Conseguimos implementar as seguintes issues para esta sprint (os sad paths também foram implementados, com verificações de quando uma ação do usuário deve retornar um 'erro' pelo sistema).
 
