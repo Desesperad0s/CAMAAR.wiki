@@ -20,6 +20,7 @@ Para integrar o frontend e o backend, foram utilizadas requisições HTTP, atrav
 
 ## Divisão de tarefas
 Para a realização das atividades do grupo, foram divididas tarefas da seguinte forma:
+
 Emerson: criação de CRUDs; testes unitários com RSpec
 
 Henrique: integração front-backend
