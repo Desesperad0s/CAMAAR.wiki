@@ -86,3 +86,6 @@ Já foram definidas as rotas no backend.
 
 # Kanban
 Na pasta de 'Projects' do nosso repositório, está o projeto 'CAMAAR', dentro dele está o Kanban criado para acompanhamento da execução das features. Segue o link: https://github.com/orgs/Desesperad0s/projects/1
+
+# Branch Sprint 2
+Nome da branch da sprint 2: Sprint2
