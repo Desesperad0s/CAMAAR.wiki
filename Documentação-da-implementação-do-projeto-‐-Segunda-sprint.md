@@ -2,13 +2,14 @@ Segue a documentação da implementação das issues do nosso projeto, com todos
 ## Criação do banco de dados
 Para a criação do banco de dados, foram feitas as _migrations_ necessárias para gerar nosso banco de dados, além de definidas as _models _e _controllers _ básicos (como não utilizamos as views do _Rails_, apenas React, desconsideramos essa parte). 
 Foi necessário editar as _migrations_ e _models_ das entidades para adicionar as relações entre elas (adicionar chaves estrangeiras ou criar uma nova tabela, como no caso da relação entre Aluno e Turma). As _migrations _podem ser encontradas no diretório 'CAMAAR_backend/db/migrate', e as _models_ no diretório 'CAMAAR_backend/app/models'.  
+
 Foi utilizado o SQLite como nosso banco de dados, pois é a configuração padrão do projeto de Rails. Para popular o banco de dados, foi utilizado as ferramentas próprias do Rails, e está presente no diretório 'CAMAAR_backend/db/seeds.rb'.
 
 ## CRUDs/backend
 Para a criação dos CRUDs das entidades do nosso projeto, foi usado o modelo de Controller e Models do Rails, com as Controllers fornecendo as rotas e impondo as regras de negócio. Todas as rotas necessárias para desenvolver as histórias de usuário foram implementadas. Para os testes unitários do backend, foram usadas as ferramentas do RSpec, onde foram definidas Factories para fornecer os objetos necessários para testes. No diretório 'CAMAAR_backend/spec', estão testes para a Controller (testa regras de negócio), Models (simulando o comportamento da interação entre aplicação e banco de dados diretamente), e testes de Request (testa o fluxo completo da requisição HTTP). 
 
 ## Testes BDDs
-Os testes de BDD (Behavior-Driven Development) foram escritos em linguagem natural estruturada, usando o Cucumber com a sintaxe Gherkin, permitindo descrever comportamentos do sistema do ponto de vista do usuário. Cada cenário é composto por passos como "Dado", "Quando" e "Então", que são mapeados para métodos Ruby chamados *step definitions*. Esses métodos utilizam ferramentas como Capybara para simular interações com a interface e FactoryBot para criar dados de teste no banco. Assim, os testes validam se o sistema atende às regras de negócio esperadas, promovendo colaboração entre desenvolvedores, testadores e stakeholders.
+Os testes de BDD (Behavior-Driven Development) foram escritos em linguagem natural estruturada, usando o Cucumber com a sintaxe Gherkin, permitindo descrever comportamentos do sistema do ponto de vista do usuário. Cada cenário é composto por passos como "Dado", "Quando" e "Então", que são mapeados para métodos Ruby chamados *step definitions*. Logo, na pasta 'step definitions' no diretório 'CAMAAR_backend', estão os passos de testes definidos para as histórias de usuário das features que nós implementamos.
 
 
 ## Frontend 
