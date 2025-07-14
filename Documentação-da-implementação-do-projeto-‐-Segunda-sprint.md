@@ -3,7 +3,7 @@ Segue a documentação da implementação das issues do nosso projeto, com todos
 Para a criação do banco de dados, foram feitas as _migrations_ necessárias para gerar nosso banco de dados, além de definidas as _models _e _controllers _ básicos (como não utilizamos as views do _Rails_, apenas React, desconsideramos essa parte). 
 Foi necessário editar as _migrations_ e _models_ das entidades para adicionar as relações entre elas (adicionar chaves estrangeiras ou criar uma nova tabela, como no caso da relação entre Aluno e Turma). As _migrations_ podem ser encontradas no diretório 'CAMAAR_backend/db/migrate', e as _models_ no diretório 'CAMAAR_backend/app/models'.  
 
-Foi utilizado o SQLite como nosso banco de dados, pois é a configuração padrão do projeto de Rails. Para popular o banco de dados, foi utilizado as ferramentas próprias do Rails, e está presente no diretório 'CAMAAR_backend/db/seeds.rb'.
+Foi utilizado o SQLite como nosso banco de dados, pois é a configuração padrão do projeto de Rails. Para popular o banco de dados, foi utilizado as ferramentas próprias do Rails, e o arquivo utilizada tem o nome 'CAMAAR_backend/db/seeds.rb'.
 
 ## CRUDs/backend
 Para a criação dos CRUDs das entidades do nosso projeto, foi usado o modelo de Controller e Models do Rails, com as Controllers fornecendo as rotas e impondo as regras de negócio. Todas as rotas necessárias para desenvolver as histórias de usuário foram implementadas. Para os testes unitários do backend, foram usadas as ferramentas do RSpec, onde foram definidas Factories para fornecer os objetos necessários para testes. No diretório 'CAMAAR_backend/spec', estão testes para a Controller (testa regras de negócio), Models (simulando o comportamento da interação entre aplicação e banco de dados diretamente), e testes de Request (testa o fluxo completo da requisição HTTP). 
@@ -79,11 +79,12 @@ Além das features iniciadas e descritas acima, começamos a desenvolver as segu
 ## Edição/exclusão de template
 
 Pontos da história: 5
-Já foram criados os métodos no backend para edição e exclusão de um template, além do fluxo básico no frontend, sendo necessário fazer a integração (já foram criados os testes unitários para estas rotas no backend). Além disso, a ação de excluir um template já foi implementada.
+
+Já foram criados os métodos no backend para edição e exclusão de um template, além do fluxo básico no frontend, sendo necessário fazer a integração (já foram criados os testes unitários para estas rotas no backend). Além disso, as telas para estas ações também foram implementadas, na tela de 'Gerenciamento.js'.
 
 ## Usuário definir senha no primeiro acesso via e-mail de cadastro/enviar emails para usuários cadastrados no sistema
 
-Um arquivo de service foi criado para executar o tratamento dos arquivos JSON importados, nessa implementação é feita a instanciação no banco dos registros presentes no JSON, além disso as rotas para a execução foram todas definidas nos respectivos arquivos. Para a definição de senha um email será enviado ao usuario para que ele possa realizar a definição de sua senha, uma vez que eles são registrados inicialmente com uma senha padrão algo que impossibilita o acesso a aplicação.
+Um arquivo de service foi criado para executar o tratamento dos arquivos JSON importados, nessa implementação é feita a instanciação no banco dos registros presentes no JSON, além disso as rotas para a execução foram todas definidas nos respectivos arquivos. Para a definição de senha um email será enviado ao usuario para que ele possa realizar a definição de sua senha, uma vez que eles são registrados inicialmente com uma senha padrão algo que impossibilita o acesso a aplicação. Além disso, as telas necessárias para essas funcionalidades também foram implementadas, na tela de 'Login.js'.
 
 # Kanban
 Na pasta de 'Projects' do nosso repositório, está o projeto 'CAMAAR', dentro dele está o Kanban criado para acompanhamento da execução das features. Segue o link: https://github.com/orgs/Desesperad0s/projects/1
