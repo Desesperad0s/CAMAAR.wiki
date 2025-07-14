@@ -83,7 +83,7 @@ Já foram criados os métodos no backend para edição e exclusão de um templat
 
 ## Usuário definir senha no primeiro acesso via e-mail de cadastro/enviar emails para usuários cadastrados no sistema
 
-Já foram definidas as rotas no backend.
+Um arquivo de service foi criado para executar o tratamento dos arquivos JSON importados, nessa implementação é feita a instanciação no banco dos registros presentes no JSON, além disso as rotas para a execução foram todas definidas nos respectivos arquivos. Para a definição de senha um email será enviado ao usuario para que ele possa realizar a definição de sua senha, uma vez que eles são registrados inicialmente com uma senha padrão algo que impossibilita o acesso a aplicação.
 
 # Kanban
 Na pasta de 'Projects' do nosso repositório, está o projeto 'CAMAAR', dentro dele está o Kanban criado para acompanhamento da execução das features. Segue o link: https://github.com/orgs/Desesperad0s/projects/1
