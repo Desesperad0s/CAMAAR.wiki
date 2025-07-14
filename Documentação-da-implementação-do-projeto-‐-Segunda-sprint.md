@@ -79,6 +79,9 @@ Além das features iniciadas e descritas acima, começamos a desenvolver as segu
 Pontos da história: 5
 Já foram criados os métodos no backend para edição e exclusão de um template, além do fluxo básico no frontend, sendo necessário fazer a integração (já foram criados os testes unitários para estas rotas no backend). Além disso, a ação de excluir um template já foi implementada.
 
-## Usuário definir senha no primeiro acesso via e-mail de cadastro
+## Usuário definir senha no primeiro acesso via e-mail de cadastro/enviar emails para usuários cadastrados no sistema
 
 Já foram definidas as rotas no backend.
+
+# Kanban
+Na pasta de 'Projects' do nosso repositório, está o projeto 'CAMAAR', dentro dele está o Kanban criado para acompanhamento da execução das features. Segue o link: https://github.com/orgs/Desesperad0s/projects/1
