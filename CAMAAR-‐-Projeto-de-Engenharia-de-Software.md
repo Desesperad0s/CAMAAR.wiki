@@ -18,3 +18,6 @@ Pedro Lucas Pereira Neris
 
 Suzana Souza Miranda
 
+### Documentação da segunda sprint
+https://github.com/Desesperad0s/CAMAAR/wiki/Documenta%C3%A7%C3%A3o-da-implementa%C3%A7%C3%A3o-do-projeto-%E2%80%90-Segunda-sprint
+
