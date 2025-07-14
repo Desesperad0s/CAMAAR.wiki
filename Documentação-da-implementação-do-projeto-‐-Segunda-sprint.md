@@ -83,7 +83,7 @@ Pontos da história: 5
 Já foram criados os métodos no backend para edição e exclusão de um template, além do fluxo básico no frontend, sendo necessário fazer a integração (já foram criados os testes unitários para estas rotas no backend). Além disso, as telas para estas ações também foram implementadas, na tela de 'Gerenciamento.js'.
 
 ## Usuário definir senha no primeiro acesso via e-mail de cadastro/enviar emails para usuários cadastrados no sistema
-
+Pontos das histórias: 3 para ambas (definir a senha no primeiro acesso via e-mail e enviar emails para usuários)
 Um arquivo de service foi criado para executar o tratamento dos arquivos JSON importados, nessa implementação é feita a instanciação no banco dos registros presentes no JSON, além disso as rotas para a execução foram todas definidas nos respectivos arquivos. Para a definição de senha um email será enviado ao usuario para que ele possa realizar a definição de sua senha, uma vez que eles são registrados inicialmente com uma senha padrão algo que impossibilita o acesso a aplicação. Além disso, as telas necessárias para essas funcionalidades também foram implementadas, na tela de 'Login.js'.
 
 # Kanban
