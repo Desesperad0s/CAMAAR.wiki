@@ -20,11 +20,11 @@ Para integrar o frontend e o backend, foram utilizadas requisições HTTP, atrav
 
 ## Divisão de tarefas
 Para a realização das atividades do grupo, foram divididas tarefas da seguinte forma:
-Emerson: criação de CRUds/testes unitários para os CRUDs que criou
+Emerson: criação de CRUDs; testes unitários com RSpec
 
 Henrique: integração front-backend
 
-Lucas: criação de CRUDS; testes unitários; integração front-backend; configuração do Docker
+Lucas: criação de CRUDS; testes unitários com RSpec; integração front-backend; configuração do Docker
 
 Pedro: definição do banco de dados através de migrations; integração front-backend;
 
