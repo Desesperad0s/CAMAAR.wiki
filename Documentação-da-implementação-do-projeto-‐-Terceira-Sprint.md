@@ -3,6 +3,7 @@ Segue a documentação da implementação das issues restantes do projeto, refat
 ## ABC Score 
 
 Para testagem do ABC Score foi instalada a gema "RubyCritic" e, após isso, os comandos _"docker exec -it camaar_rails bash"_ e _"bundle exec rubycritic"_ são executados para verificar se algum método tiver resultado maior ou igual a 20. Após essa verificação a maioria dos métodos que cumpriam esse pré-requisito foram refatorados.
+### ABC Score antes da refatoração
 
 | Arquivo                  | ABC Score |
 |--------------------------|-----------|
