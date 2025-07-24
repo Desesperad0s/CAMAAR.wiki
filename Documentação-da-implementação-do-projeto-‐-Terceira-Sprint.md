@@ -95,7 +95,7 @@ rails db:seed
 ## Executar os passos dos cenários BDD
 ```bash
 docker exec -it camaar_rails bash
-bundle exec cucumber features/nome-da-feature.feature
+bundle exec cucumber --tags @api --format pretty
 ```
 ---
 
