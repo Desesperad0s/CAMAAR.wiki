@@ -80,7 +80,7 @@ Após isso, os comandos _"docker exec -it camaar_rails bash"_ e "_rdoc -all app/
 ### Cadastro de Usuários do Sistema
 * Tela de cadastro para novos usuários com campos obrigatórios (nome, e-mail, perfil, etc).
 * Validação de dados no frontend e backend.
-* Envio de e-mail de confirmação de cadastro.
+* Envio de e-mail de confirmação de cadastro (Para efeitos de teste o envio foi direcionado a apenas um e-mail).
 * Associação do usuário a permissões e perfis do sistema.
 ### Criar Template de Formulário
 * Interface para criação de templates de formulários dinâmicos.
