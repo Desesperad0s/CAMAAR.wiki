@@ -55,7 +55,7 @@ Para testagem do ABC Score foi instalada a gema _"RubyCritic"_. Para fazer a an�
 docker exec -it camaar_rails bash
 bundle exec rubycritic app
 ```
-Ao rodar estes comandos _"bundle exec rubycritic app"_, serão gerados arquivos HTML no diretório "tmp/rubycritic" dentro de CAMAAR_backend (caminho completo: CAMAAR/CAMAAR_backend/tmp/rubycritic), com o resultado da análise de código. A análise da complexidade de cada arquivo está em "code_index.html" (foi definido a restrição "app" ao rodar o comando do rubycritic para excluir métodos auxiliares/de testes).
+Ao rodar estes comandos, serão gerados arquivos HTML no diretório "tmp/rubycritic" dentro de CAMAAR_backend (caminho completo: CAMAAR/CAMAAR_backend/tmp/rubycritic), com o resultado da análise de código. A análise da complexidade de cada arquivo está em "code_index.html" (foi definido a restrição "app" ao rodar o comando do rubycritic para excluir métodos auxiliares/de testes).
 
 
 ## Documentação do código com RDoc
