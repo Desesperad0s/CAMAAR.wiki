@@ -32,7 +32,7 @@ rails db:seed
 
 ---
 
-Para esta sprint, foram terminadas as implementações de todas as issues restantes do projeto. Também foi feita a análise do código usando ABC Score (com a gema rubycritic) e foram refatorados os métodos/classes necessários. Mais testes unitários foram criados para aumentar a cobertura de testes do nosso código (a análise da cobertura foi feita utilizando a gema Simplecov), além de ser feita a documentação do código através de comentários nos métodos/classes (utilizando RDoc). Foram definidos as versões finais dos testes RSpec/BDD. Segue a documentação:
+Para esta sprint, foram terminadas as implementações de todas as issues restantes do projeto. Também foi feita a análise do código usando ABC Score (com a gema rubycritic) e foram refatorados os métodos/classes necessários. Mais testes unitários foram criados para aumentar a cobertura de testes do nosso código (a análise da cobertura foi feita utilizando a gema SimpleCov), além de ser feita a documentação do código através de comentários nos métodos/classes (utilizando RDoc). Foram definidos as versões finais dos testes RSpec/BDD. Segue a documentação:
 
 
 # Resultados da refatoração
@@ -47,7 +47,7 @@ Após analisarmos os resultados do ABC Score (gerado pela gema rubycritic) descr
 | `app/services/json_processor_service.rb` | 105 | 25.2 | Centralizar processamento de dados JSON, separar responsabilidades e facilitar testes. <br>**Métodos criados:**<br>•  `create_or_update_user(aluno_data, role)`: cria ou atualiza usuário (chamado por `process_aluno`).<br>• `associate_user_to_turma(aluno, turma)`: associa usuário à turma (chamado por `process_aluno`).<br>• `find_turma(errors)`: busca turma padrão e trata erro (chamado por `process_discentes`).<br>• `each_aluno(data)`: itera alunos de cada turma do JSON (chamado por `process_discentes`).<br>• `process_aluno(aluno_data, turma, errors)`: processa e associa aluno individualmente (chamado por `process_discentes`).<br>• `determine_role(aluno_data)`: determina o papel do usuário (chamado por `process_aluno`). |
 
 # ABC Score, documentação, cobertura de testes e execução de testes
-A seguir, seguem os passos para revisar o código da nossa aplicação (ABC Score, usando rubycritic), gerar a documentação utilizando RDoc, ver a cobertura de testes (utilizando Simplecov) e executar os testes. Vale ressaltar que, para todas essas funcionalidades, é necessário que o container Docker da aplicação esteja rodando.
+A seguir, seguem os passos para revisar o código da nossa aplicação (ABC Score, usando rubycritic), gerar a documentação utilizando RDoc, ver a cobertura de testes (utilizando SimpleCov) e executar os testes. Vale ressaltar que, para todas essas funcionalidades, é necessário que o container Docker da aplicação esteja rodando.
  
 ## ABC Score 
 Para testagem do ABC Score foi instalada a gema _"RubyCritic"_. Para fazer a análise do código e gerar um documento HTML com o resultado dessa análise, rode os seguintes comandos:
@@ -72,7 +72,7 @@ rdoc -all app/controllers app/services app/models -o doc/html --title "CAMAAR Ba
 ```
 Após executar esses comandos, um novo diretório chamado 'doc' será criado dentro de 'CAMAAR_backend' (caminho completo: CAMAAR/CAMAAR_backend/doc), contendo os arquivos HTML com a documentação do código (a página 'index.html' centraliza todas as classes/controllers/models do projeto). Como apenas os métodos das controllers/models são importantes para a implementação, foram desconsiderados os métodos de teste/outros métodos auxiliares da aplicação. Cabe ressaltar que, como a maioria dos métodos estão na Controller, algumas models não possuem método e, portanto, não possuem comentários de documentação. Através dos comentários e da gema RDoc, foi possível criar uma documentação bem estruturada e completa dos métodos da nossa aplicação.
 
-## Cobertura dos testes (Simplecov)
+## Cobertura dos testes (SimpleCov)
 
 A gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Foram adicionados novos testes para os métodos que estavam com baixa cobertura, sendo alcançada uma cobertura de testes de 93.04% para nosso código.  Para executar a análise de cobertura dos testes do nosso código, rode os seguintes comandos:
 ```bash
