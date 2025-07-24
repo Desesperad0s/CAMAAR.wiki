@@ -25,6 +25,52 @@ docker-compose up --build
 | **Backend**   | `http://localhost:3333` |
 | **Frontend**  | `http://localhost:3000` |
 
+## Rodar testes unitários (com o docker compose em execução)
+```bash
+docker exec -it camaar_rails bash
+bundle exec rspec
+```
+## Executar migrations e popular o banco de dados(com o docker compose em execução)
+```bash
+docker exec -it camaar_rails bash
+rails db:migrate
+rails db:seed
+```
+
+## Gerar documentação no padrão Rdocs
+
+```bash
+docker exec -it camaar_rails bash
+rdoc -all app/controllers app/services app/models -o doc/html --title "CAMAAR Backend Documentation"
+
+```
+Um novo diretório chamado 'doc' será criado, contendo os arquivos HTML com a documentação do código (a página 'index.html' centraliza todas as classes/controllers/models do projeto).
+
+Cabe ressaltar que, como a maioria dos métodos estão na Controller, algumas models não possuem método e, portanto, não possuem comentários de documentação.
+---
+
+## Executar os passos dos cenários BDD
+```bash
+docker exec -it camaar_rails bash
+bundle exec cucumber features/nome-da-feature.feature
+```
+---
+
+## Gerar ABC Score utilizando rubycritic
+```bash
+docker exec -it camaar_rails bash
+bundle exec rubycritic
+```
+O arquivo 'overview.html' com a revisão do código deste projeto estará no diretório "/app/tmp/rubycritic". Abra esta página em algum navegador/servidor (utilizando a extensão Five Server do VSCode, por exemplo) para visualizá-la. Apenas os arquivos de models/controllers são relevantes nesta página.
+
+---
+
+## Verificar cobertura de testes utilizando SimpleCov
+```bash
+docker exec -it camaar_rails bash
+bundle exec rspec
+```
+Ao executar os arquivos de teste RSpec, automaticamente será criada um diretório 'coverage', onde dentro dele estará um arquivo HTML contendo a análise de cobertura de testes do nosso programa.
 
 ## ABC Score 
 É necessário estar com o container do Docker funcionando para conseguir gerar o ABC Score.
