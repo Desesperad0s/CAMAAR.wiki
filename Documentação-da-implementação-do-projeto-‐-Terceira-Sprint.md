@@ -1,8 +1,12 @@
 Segue a documentação da implementação das issues restantes do projeto, refatorações e testes de cobertura:
 
-## ABC Score 
+##Como executar o projeto
 
-Para testagem do ABC Score foi instalada a gema _"RubyCritic"_ e, após isso, os comandos _"docker exec -it camaar_rails bash"_ e _"bundle exec rubycritic"_ são executados para verificar se algum método tiver resultado maior ou igual a 20. Após essa verificação a maioria dos métodos que cumpriam esse pré-requisito foram refatorados.
+
+
+## ABC Score 
+É necessário estar com o container do Docker funcionando para conseguir gerar o ABC Score.
+Para testagem do ABC Score foi instalada a gema _"RubyCritic"_ e, após isso, os comandos _"docker exec -it camaar_rails bash"_ e _"bundle exec rubycritic app"_ são executados para verificar se algum método tiver resultado maior ou igual a 20. Após essa verificação, a maioria dos métodos que cumpriam esse pré-requisito foram refatorados. Ao rodar o comando _"bundle exec rubycritic app"_, serão gerados arquivos HTML no diretório "tmp/rubycritic"(dentro de CAMAAR_backend), com o resultado da análise de código. A análise da complexidade de cada arquivo está em "code_index.html" (foi definido a restrição "app" ao rodar o comando do rubycritic para excluir métodos auxiliares/de testes).
 ### ABC Score antes da refatoração
 
 | Arquivo                  | ABC Score |
@@ -15,8 +19,9 @@ Para testagem do ABC Score foi instalada a gema _"RubyCritic"_ e, após isso, os
 
 
 ## Cobertura dos testes (RSpec)
+É necessário estar com o container do Docker funcionando para conseguir executar a análise de cobertura de testes.
 
-Em seguida, a gema _"SimpleCov"_ foi instalada e a análise do código foi feita. De acordo com a documentação da gema. Após rodar o comando _"bundle exec rspec"_ foi possível verificar a porcentagem de cobertura dos testes unitários com o RSpec, e assim, foram implementados mais testes para os **controllers/models** que possuiam cobertura menor que 90%.
+Em seguida, a gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Após rodar os comandos _"docker exec -it camaar_rails bash"_ e _"bundle exec rubycritic app"_ foi possível verificar a porcentagem de cobertura dos testes unitários com o RSpec, e assim, foram implementados mais testes para os **controllers/models** que possuiam cobertura menor que 90%. Um novo diretório chamado "coverage" será criado dentro de CAMAAR_backend, com um arquivo HTML contendo a análise de cobertura de testes do nosso código (apenas cobertura de models/controllers são relevantes). 
 
 
 ## Happy Path e Sad Path nas features do Cucumber/Rspec
