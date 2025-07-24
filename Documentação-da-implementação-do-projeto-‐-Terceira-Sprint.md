@@ -93,7 +93,7 @@ rails db:migrate
 rails db:seed
 ```
 
-## Rodar testes unitários 
+## Executar testes unitários 
 ```bash
 docker exec -it camaar_rails bash
 bundle exec rspec
