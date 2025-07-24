@@ -15,7 +15,7 @@ FRONTEND_PORT=3000
 ```bash
 docker-compose up --build
 ```
-## Executar migrations e popular o banco de dados (necessário antes de realizar os testes/análise de cobertura de testes)
+## Executar migrations e popular o banco de dados (necessário antes de realizar os testes/análise de cobertura de testes pela primeira vez)
 
 ```bash
 docker exec -it camaar_rails bash
@@ -74,7 +74,7 @@ Após executar esses comandos, um novo diretório chamado 'doc' será criado den
 
 ## Cobertura dos testes (Simplecov)
 
-A gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Foram adicionados novos testes para os métodos que estavam com baixa cobertura.  Para executar a análise de cobertura dos testes do nosso código, rode os seguintes comandos:
+A gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Foram adicionados novos testes para os métodos que estavam com baixa cobertura, sendo alcançada uma cobertura de testes de 93.04% para nosso código.  Para executar a análise de cobertura dos testes do nosso código, rode os seguintes comandos:
 ```bash
 docker exec -it camaar_rails bash
 bundle exec rspec
@@ -84,8 +84,8 @@ Um novo diretório chamado "coverage" será criado dentro de CAMAAR_backend (cam
 
 ## Happy Path e Sad Path nas features do Cucumber/Rspec
 
-Os testes unitários acima, que foram criados para aumentar a taxa de cobertura, foram criados usando Happy Path e Sad Path, além disso, como mencionado nas instruções, nas features do Cucumber foram adicionadas Happy Path e Sad Path sem alteração nas features. Os testes unitários estão no diretório "CAMAAR/CAMAAR_backend/spec", e os testes BDD no diretório
-## Executar migrations e popular o banco de dados (necessário antes de realizar os testes)
+Os testes unitários acima, que foram criados para aumentar a taxa de cobertura, foram criados usando Happy Path e Sad Path, além disso, como mencionado nas instruções, nas features do Cucumber foram adicionadas 'Happy Path e Sad Path sem alteração nas features. Os testes unitários estão no diretório "CAMAAR/CAMAAR_backend/spec", e os testes BDD no diretório "CAMAAR/CAMAAR_backend/features/step_definitions".
+## Executar migrations e popular o banco de dados (necessário antes de realizar os testes pela primeira vez)
 
 ```bash
 docker exec -it camaar_rails bash
