@@ -38,23 +38,23 @@ Após isso, os comandos _"docker exec -it camaar_rails bash"_ e "_rdoc -all app/
 
 ## Implementação de Features
 
-# Sistema de Definição de Senha:
+### Sistema de Definição de Senha:
 * Implementação do fluxo para definição de senha no primeiro acesso.
 * Validação de requisitos de senha (mínimo de caracteres, caracteres especiais, etc).
 * Integração com o sistema de autenticação para garantir segurança.
 * Feedback visual ao usuário sobre a força da senha.
-# Redefinição de Senha
+### Redefinição de Senha
 * Permite que o usuário solicite a redefinição de senha via e-mail cadastrado.
 * Geração de token seguro e temporário para redefinição.
 * Envio automático de e-mail com link para redefinir a senha.
 * Validação do token e atualização segura da senha.
 * Mensagens de sucesso e erro para o usuário durante o processo.
-# Cadastro de Usuários do Sistema
+### Cadastro de Usuários do Sistema
 * Tela de cadastro para novos usuários com campos obrigatórios (nome, e-mail, perfil, etc).
 * Validação de dados no frontend e backend.
 * Envio de e-mail de confirmação de cadastro.
 * Associação do usuário a permissões e perfis do sistema.
-# Criar Template de Formulário
+### Criar Template de Formulário
 * Interface para criação de templates de formulários dinâmicos.
 * Suporte a campos customizáveis e questões aninhadas.
 * Salvamento e edição de templates existentes.
