@@ -1,7 +1,29 @@
 Segue a documentação da implementação das issues restantes do projeto, refatorações e testes de cobertura:
 
-##Como executar o projeto
+# Execução do Projeto com Docker Compose
 
+## Pré-requisitos
+- Docker ([Instalação](https://docs.docker.com/engine/install/))
+- Docker Compose ([Instalação](https://docs.docker.com/compose/install/))
+
+## Configuração Inicial
+ Criar arquivo `.env` na raiz do projeto:
+```env
+BACKEND_PORT=3333
+FRONTEND_PORT=3000
+```
+
+## Iniciar Aplicação
+```bash
+docker-compose up --build
+```
+
+## Acesso aos Serviços
+
+| Serviço       | URL                          |
+|---------------|------------------------------|
+| **Backend**   | `http://localhost:3333` |
+| **Frontend**  | `http://localhost:3000` |
 
 
 ## ABC Score 
