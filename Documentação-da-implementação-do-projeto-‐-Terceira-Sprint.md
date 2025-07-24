@@ -15,6 +15,13 @@ FRONTEND_PORT=3000
 ```bash
 docker-compose up --build
 ```
+## Executar migrations e popular o banco de dados (necessário antes de realizar os testes/análise de cobertura de testes)
+
+```bash
+docker exec -it camaar_rails bash
+rails db:migrate
+rails db:seed
+```
 
 ## Acesso aos Serviços
 
@@ -29,7 +36,7 @@ Para esta sprint, foram terminadas as implementações de todas as issues restan
 
 
 # Resultados da refatoração
-Após analisarmos os resultados do ABC Score (gerado pela gema rubycritic) descrita acima, os métodos que possuiam ABC Score (mais especificamente, complexidade/método) maior ou igual a 20 foram refatorados. Os resultados da refatoração são apresentados abaixo. A principal estratégia de refatoração utilizada foi a criação de novos métodos auxiliares para diminuir a complexidade dos métodos já existentes. Com isso, foi possível evitar duplicação de código, seguindo o princípio DRY (Dont Repeat Yourself). 
+Após analisarmos os resultados do ABC Score (gerado pela gema rubycritic) descrita mais a frente, os métodos que possuiam ABC Score (mais especificamente, complexidade/método) maior ou igual a 20 foram refatorados. Os resultados da refatoração são apresentados abaixo. A principal estratégia de refatoração utilizada foi a criação de novos métodos auxiliares para diminuir a complexidade dos métodos já existentes. Com isso, foi possível evitar duplicação de código, seguindo o princípio DRY (Dont Repeat Yourself). 
 | Arquivo | ABC Score antes da refatoração | ABC Score depois da refatoração | Mudanças realizadas |
 |--------|------------------|------------------|----------------------|
 | `app/services/email_service.rb` | 39.1 | 25.5 | Centralizar e simplificar o envio de emails, reduzir duplicação e complexidade, e garantir tratamento consistente de erros. <br>**Métodos criados:**<br>• `process_first_access_email(user)`: gera token, cria email, entrega e constrói resultado para primeiro acesso (chamado por `send_first_access_emails`).<br>• `deliver_email(email, user, type)`: centraliza entrega de email e mensagem de status (chamado por `process_first_access_email` e `send_password_reset_email`). |
@@ -78,17 +85,18 @@ Um novo diretório chamado "coverage" será criado dentro de CAMAAR_backend, com
 ## Happy Path e Sad Path nas features do Cucumber/Rspec
 
 Os testes unitários acima, que foram criados para aumentar a taxa de cobertura, foram criados usando Happy Path e Sad Path, além disso, como mencionado nas instruções, nas features do Cucumber foram adicionadas Happy Path e Sad Path sem alteração nas features. Os testes unitários estão no diretório "CAMAAR/CAMAAR_backend/spec", e os testes BDD no diretório
+## Executar migrations e popular o banco de dados (necessário antes de realizar os testes)
+
+```bash
+docker exec -it camaar_rails bash
+rails db:migrate
+rails db:seed
+```
 
 ## Rodar testes unitários 
 ```bash
 docker exec -it camaar_rails bash
 bundle exec rspec
-```
-## Executar migrations e popular o banco de dados
-```bash
-docker exec -it camaar_rails bash
-rails db:migrate
-rails db:seed
 ```
 ---
 
