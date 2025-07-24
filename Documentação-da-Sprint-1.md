@@ -44,22 +44,22 @@ No código, os Happy e Sad Paths foram descritos nos arquivos dentro do diretór
 
 As seguintes funcionalidades serão desenvolvidas, com cada uma sendo uma issue do repositório original, onde cada issue também define as regras de negócio da funcionalidade (o membro responsável por desenvolver o BDD de cada funcionalidade está no arquivo Miro criado, juntamente com os cenários que ele criou).
 <h2> Features e pontos atribuídas para cada uma </h2>
-- Admin criar template para formulários ([Issue #102](https://github.com/EngSwCIC/CAMAAR/issues/102)) — pontos: 3 — Responsável por criar BDD: Pedro  
-- Usuário (participante de uma turma) responder questionário da turma ([Issue #99](https://github.com/EngSwCIC/CAMAAR/issues/99)) — pontos: 2 — Responsável por criar BDD: Lucas  
-- Admin criar formulário a partir de um template para as turmas que escolher ([Issue #103](https://github.com/EngSwCIC/CAMAAR/issues/103)) — pontos: 3 — Responsável por criar BDD: Pedro  
-- Admin criar formulário a partir de um template para alunos ou professores (bônus) ([Issue #113](https://github.com/EngSwCIC/CAMAAR/issues/113)) — pontos: 2 — Responsável por criar BDD: Suzana  
-- Admin exportar resultados de formulário como um arquivo CSV ([Issue #101](https://github.com/EngSwCIC/CAMAAR/issues/101)) — pontos: 5 — Responsável por criar BDD: Lucas  
-- Admin editar e deletar templates criados ([Issue #112](https://github.com/EngSwCIC/CAMAAR/issues/112)) — pontos: 5 — Responsável por criar BDD: Emerson  
-- Admin importar dados do SIGAA ([Issue #98](https://github.com/EngSwCIC/CAMAAR/issues/98)) — pontos: 2 — Responsável por criar BDD: Emerson  
-- Usuário fazer login no sistema ([Issue #104](https://github.com/EngSwCIC/CAMAAR/issues/104)) — pontos: 2 — Responsável por criar BDD: Pedro  
-- Admin gerenciar turmas do departamento que pertence (bônus) ([Issue #106](https://github.com/EngSwCIC/CAMAAR/issues/106)) — pontos: 1 — Responsável por criar BDD: Suzana  
-- Usuário definir senha no primeiro acesso via e-mail de cadastro ([Issue #105](https://github.com/EngSwCIC/CAMAAR/issues/105)) — pontos: 3 — Responsável por criar BDD: Lucas  
-- Usuário redefinir senha a partir do e-mail (bônus) ([Issue #107](https://github.com/EngSwCIC/CAMAAR/issues/107)) — pontos: 3 — Responsável por criar BDD: Lucas  
-- Administrador cadastrar participantes de turmas do SIGAA ([Issue #100](https://github.com/EngSwCIC/CAMAAR/issues/100)) — pontos: 3 — Responsável por criar BDD: Emerson  
-- Administrador gerenciar templates criados ([Issue #111](https://github.com/EngSwCIC/CAMAAR/issues/111)) — pontos: 2 — Responsável por criar BDD: Suzana  
-- Admin atualizar base de dados já existente com os dados atuais do SIGAA ([Issue #108](https://github.com/EngSwCIC/CAMAAR/issues/108)) — pontos: 2 — Responsável por criar BDD: Henrique  
-- Usuário (participante de uma turma) deve ver os formulários não respondidos das turmas que está matriculado ([Issue #109](https://github.com/EngSwCIC/CAMAAR/issues/109)) — pontos: 2 — Responsável por criar BDD: Henrique  
-- Admin ver os formulários criados e gerar relatório das respostas ([Issue #110](https://github.com/EngSwCIC/CAMAAR/issues/110)) — pontos: 5 — Responsável por criar BDD: Pedro  
+- Admin criar template para formulários \([Issue \#102](https://github.com/EngSwCIC/CAMAAR/issues/102)\) — pontos: 3 — Responsável por criar BDD: Pedro  
+- Usuário \(participante de uma turma\) responder questionário da turma \([Issue \#99](https://github.com/EngSwCIC/CAMAAR/issues/99)\) — pontos: 2 — Responsável por criar BDD: Lucas  
+- Admin criar formulário a partir de um template para as turmas que escolher \([Issue \#103](https://github.com/EngSwCIC/CAMAAR/issues/103)\) — pontos: 3 — Responsável por criar BDD: Pedro  
+- Admin criar formulário a partir de um template para alunos ou professores \(bônus\) \([Issue \#113](https://github.com/EngSwCIC/CAMAAR/issues/113)\) — pontos: 2 — Responsável por criar BDD: Suzana  
+- Admin exportar resultados de formulário como um arquivo CSV \([Issue \#101](https://github.com/EngSwCIC/CAMAAR/issues/101)\) — pontos: 5 — Responsável por criar BDD: Lucas  
+- Admin editar e deletar templates criados \([Issue \#112](https://github.com/EngSwCIC/CAMAAR/issues/112)\) — pontos: 5 — Responsável por criar BDD: Emerson  
+- Admin importar dados do SIGAA \([Issue \#98](https://github.com/EngSwCIC/CAMAAR/issues/98)\) — pontos: 2 — Responsável por criar BDD: Emerson  
+- Usuário fazer login no sistema \([Issue \#104](https://github.com/EngSwCIC/CAMAAR/issues/104)\) — pontos: 2 — Responsável por criar BDD: Pedro  
+- Admin gerenciar turmas do departamento que pertence \(bônus\) \([Issue \#106](https://github.com/EngSwCIC/CAMAAR/issues/106)\) — pontos: 1 — Responsável por criar BDD: Suzana  
+- Usuário definir senha no primeiro acesso via e-mail de cadastro \([Issue \#105](https://github.com/EngSwCIC/CAMAAR/issues/105)\) — pontos: 3 — Responsável por criar BDD: Lucas  
+- Usuário redefinir senha a partir do e-mail \(bônus\) \([Issue \#107](https://github.com/EngSwCIC/CAMAAR/issues/107)\) — pontos: 3 — Responsável por criar BDD: Lucas  
+- Administrador cadastrar participantes de turmas do SIGAA \([Issue \#100](https://github.com/EngSwCIC/CAMAAR/issues/100)\) — pontos: 3 — Responsável por criar BDD: Emerson  
+- Administrador gerenciar templates criados \([Issue \#111](https://github.com/EngSwCIC/CAMAAR/issues/111)\) — pontos: 2 — Responsável por criar BDD: Suzana  
+- Admin atualizar base de dados já existente com os dados atuais do SIGAA \([Issue \#108](https://github.com/EngSwCIC/CAMAAR/issues/108)\) — pontos: 2 — Responsável por criar BDD: Henrique  
+- Usuário \(participante de uma turma\) deve ver os formulários não respondidos das turmas que está matriculado \([Issue \#109](https://github.com/EngSwCIC/CAMAAR/issues/109)\) — pontos: 2 — Responsável por criar BDD: Henrique  
+- Admin ver os formulários criados e gerar relatório das respostas \([Issue \#110](https://github.com/EngSwCIC/CAMAAR/issues/110)\) — pontos: 5 — Responsável por criar BDD: Pedro  
 </ul>
 
 
