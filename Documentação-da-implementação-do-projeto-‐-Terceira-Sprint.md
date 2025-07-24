@@ -55,7 +55,7 @@ Para testagem do ABC Score foi instalada a gema _"RubyCritic"_. Para fazer a an�
 docker exec -it camaar_rails bash
 bundle exec rubycritic app
 ```
-Ao rodar estes comandos _"bundle exec rubycritic app"_, serão gerados arquivos HTML no diretório "tmp/rubycritic"(dentro de CAMAAR_backend), com o resultado da análise de código. A análise da complexidade de cada arquivo está em "code_index.html" (foi definido a restrição "app" ao rodar o comando do rubycritic para excluir métodos auxiliares/de testes).
+Ao rodar estes comandos _"bundle exec rubycritic app"_, serão gerados arquivos HTML no diretório "tmp/rubycritic" dentro de CAMAAR_backend (caminho completo: CAMAAR/CAMAAR_backend/tmp/rubycritic), com o resultado da análise de código. A análise da complexidade de cada arquivo está em "code_index.html" (foi definido a restrição "app" ao rodar o comando do rubycritic para excluir métodos auxiliares/de testes).
 
 
 ## Documentação do código com RDoc
@@ -79,7 +79,7 @@ A gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Foram adic
 docker exec -it camaar_rails bash
 bundle exec rspec
 ```
-Um novo diretório chamado "coverage" será criado dentro de CAMAAR_backend, com um arquivo HTML contendo a análise de cobertura de testes do nosso código (apenas cobertura de models/controllers são relevantes). 
+Um novo diretório chamado "coverage" será criado dentro de CAMAAR_backend (caminho completo: CAMAAR/CAMAAR_backend/coverage), com um arquivo HTML (`index.html`) contendo a análise de cobertura de testes do nosso código (apenas cobertura de models/controllers são relevantes). 
 
 
 ## Happy Path e Sad Path nas features do Cucumber/Rspec
