@@ -109,6 +109,10 @@ bundle exec cucumber --tags @api --format pretty
 
 # Fluxo do Sistema
 
+## Fluxo de Admin
+
+![](https://media.discordapp.net/attachments/1184653721343369306/1398092228164845730/image.png?ex=68841a5a&is=6882c8da&hm=696ac5c5824037215bfa83596e4c012be110769526980a4566e98e1b37ad72ee&=&format=webp&quality=lossless&width=1745&height=864)
+
 
 # Implementação de Features
 
