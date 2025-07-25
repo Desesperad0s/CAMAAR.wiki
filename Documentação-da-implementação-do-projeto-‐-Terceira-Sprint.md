@@ -109,9 +109,25 @@ bundle exec cucumber --tags @api --format pretty
 
 # Fluxo do Sistema
 
+## Fluxo Geral
+
+### Tela de Login
+Onde os usuários fazem login com email e senha.
+![](https://media.discordapp.net/attachments/1184653721343369306/1398092228164845730/image.png?ex=68841a5a&is=6882c8da&hm=696ac5c5824037215bfa83596e4c012be110769526980a4566e98e1b37ad72ee&=&format=webp&quality=lossless&width=1745&height=864)
+
 ## Fluxo de Admin
 
-![](https://media.discordapp.net/attachments/1184653721343369306/1398092228164845730/image.png?ex=68841a5a&is=6882c8da&hm=696ac5c5824037215bfa83596e4c012be110769526980a4566e98e1b37ad72ee&=&format=webp&quality=lossless&width=1745&height=864)
+### Tela de Formulários 
+Onde os admins conseguem ver os formulários já criados.
+![](https://media.discordapp.net/attachments/1184653721343369306/1398092380363554857/image.png?ex=68841a7e&is=6882c8fe&hm=8af2ff06a9ac36d4ada7c5716cd2f8700b4f82c84d1b3045fb5afbc395142a8b&=&format=webp&quality=lossless&width=1754&height=863)
+
+### Tela de Gerenciamento
+Onde os admins conseguem importar dados do SIGAA, ir para a tela de administração de templates, ir para a tela de enviar formulários e gerar um arquivo .xlsx com os resultados dos formulários.
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398092434172411964/image.png?ex=68841a8b&is=6882c90b&hm=40c00487d25c8a17d1931bcde56e3db0c60e1d94d3484dfd1103eb600f72427a&)
+
+### Tela de administração de templates
+Onde os admins conseguem criar criar, editar, ou deletar templates e suas questões. Ao clicar em criar, a tela de criação de templates é aberta.
+![](https://media.discordapp.net/attachments/1184653721343369306/1398094297198497792/image.png?ex=68841c47&is=6882cac7&hm=050cd1aa58556141d951d282cc664a2be7fbd0d4d937ba726ba3c643d071761c&=&format=webp&quality=lossless&width=1741&height=864)
 
 
 # Implementação de Features
