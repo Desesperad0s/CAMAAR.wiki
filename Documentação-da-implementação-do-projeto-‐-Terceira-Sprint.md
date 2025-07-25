@@ -74,7 +74,7 @@ Após executar esses comandos, um novo diretório chamado 'doc' será criado den
 
 ## Cobertura dos testes (SimpleCov)
 
-A gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Foram adicionados novos testes para os métodos que estavam com baixa cobertura, sendo alcançada uma cobertura de testes de 93.04% para nosso código.  Para executar a análise de cobertura dos testes do nosso código, rode os seguintes comandos:
+A gema _"SimpleCov"_ foi instalada e a análise do código foi feita. Foram adicionados novos testes para os métodos que estavam com baixa cobertura, sendo alcançada uma cobertura de testes de 93.14% para nosso código.  Para executar a análise de cobertura dos testes do nosso código, rode os seguintes comandos:
 ```bash
 docker exec -it camaar_rails bash
 bundle exec rspec
@@ -106,6 +106,8 @@ docker exec -it camaar_rails bash
 bundle exec cucumber --tags @api --format pretty
 ```
 ---
+## Pipeline de CI/CD
+Foi feita a configuração automatizada de testes, utilizando uma pipleine CI/CD.
 
 # Fluxo do Sistema
 
@@ -162,43 +164,49 @@ Ao clicar em um formulário essa tela abre e o usuário pode responder as quest�
 
 
 # Implementação de Features
-
-### Sistema de Definição de Senha:
-* Implementação do fluxo para definição de senha no primeiro acesso.
-* Validação de requisitos de senha (mínimo de caracteres, caracteres especiais, etc).
-* Integração com o sistema de autenticação para garantir segurança.
-* Feedback visual ao usuário sobre a força da senha.
-### Redefinição de Senha
-* Permite que o usuário solicite a redefinição de senha via e-mail cadastrado.
-* Geração de token seguro e temporário para redefinição.
-* Envio automático de e-mail com link para redefinir a senha.
-* Validação do token e atualização segura da senha.
-* Mensagens de sucesso e erro para o usuário durante o processo.
-### Cadastro de Usuários do Sistema
+Para logar na aplicação, pode-se utilizar os campos de e-mail/senha presentes no arquivo de seed (CAMAAR/CAMAAR_backend/db/seeds.rb). As seguintes funcionalidades foram implementadas (fazendo a ligação com as issues do repositório original)
+### Cadastro de Usuário e Sistema de Definição de Senha no Primeiro Acesso (<a href="https://github.com/EngSwCIC/CAMAAR/issues/105" target="_blank">Issue #105</a>):
 * Tela de cadastro para novos usuários com campos obrigatórios (nome, e-mail, perfil, etc).
-* Validação de dados no frontend e backend.
-* Envio de e-mail de confirmação de cadastro (Para efeitos de teste o envio foi direcionado a apenas um e-mail).
-* Associação do usuário a permissões e perfis do sistema.
-### Criar Template de Formulário
-* Interface para criação de templates de formulários dinâmicos.
-* Suporte a campos customizáveis e questões aninhadas.
-* Salvamento e edição de templates existentes.
-* Visualização prévia do template antes de salvar.
-### Gestão de Formulários
-* Criação de formulários baseados em templates para turmas específicas, somente em turmas associadas ao departamento do admin
-* Seleção de público-alvo (alunos ou professores) para cada formulário
-* Definição de datas de envio e prazos de resposta
-* Visualização de formulários criados e seu status
-### Sistema de Respostas
-* Interface para participantes responderem formulários das turmas matriculadas
-* Visualização de formulários pendentes por usuário
-* Validação de campos obrigatórios antes do envio
-* Salvamento automático das respostas no sistema
-* Controle de acesso baseado na turma que o discente/docente está associado
-### Relatórios e Exportação
-* Geração de relatórios a partir das respostas coletadas
-* Exportação de dados em formato CSV para análise externa
-### Pipeline de CI/CD
-* Configuração automatizada de testes em ambiente Ubuntu.
-* Execução de suíte de testes RSpec.
-* Integração contínua com GitHub Actions para validação de pull requests.
+* Envio de e-mail de confirmação de cadastro, com definição de senha do primeiro acesso (para efeitos de teste, todos os e-mails estão sendo enviados para um e-mail pré-definido, "231003406@aluno.unb.br")
+* Validação de requisitos de senha (mínimo de caracteres, caracteres especiais, etc)
+* Integração com o sistema de autenticação para garantir segurança
+
+### Login no Sistema (<a href="https://github.com/EngSwCIC/CAMAAR/issues/104" target="_blank">Issue #104</a>)
+* Login para estudantes, professores e administradores
+* Mensagens de erro para credenciais inválidas ou campos obrigatórios
+
+### Redefinição de Senha (<a href="https://github.com/EngSwCIC/CAMAAR/issues/107" target="_blank">Issue #107</a>) 
+* Permite que o usuário solicite a redefinição de senha via e-mail cadastrado
+* Envio automático de e-mail com link para redefinir a senha (enviado para um e-mail pré-definido, "231003406@aluno.unb.br")
+* Validação do token e atualização segura da senha
+
+### Visualizar, Criar, Editar e Excluir Template (<a href="https://github.com/EngSwCIC/CAMAAR/issues/111 " target="_blank">Issue #111</a>, <a href="https://github.com/EngSwCIC/CAMAAR/issues/102" target="_blank">Issue #102</a> e <a href="https://github.com/EngSwCIC/CAMAAR/issues/112" target="_blank">Issue #112</a> )
+* Interface para criação, edição e deleção de templates de formulários
+* Validação de campos obrigatórios ao criar/editar template
+* Visualização de templates criados pelo administrador
+* Restrição de acesso a templates de outros administradores
+
+### Criação de Formulários a partir de Templates (<a href="https://github.com/EngSwCIC/CAMAAR/issues/103" target="_blank">Issue #103</a> e <a href="https://github.com/EngSwCIC/CAMAAR/issues/113" target="_blank">Issue #113</a> )
+* Admin cria formulários para turmas, podendo selecionar entre alunos e professores para responderem
+* Seleção de template, turma e público-alvo
+
+### Importação e Atualização de Dados do SIGAA  (<a href="https://github.com/EngSwCIC/CAMAAR/issues/98" target="_blank">Issue #98</a> e <a href="https://github.com/EngSwCIC/CAMAAR/issues/108" target="_blank">Issue #108</a> )
+* Admin pode importar dados de turmas, matérias e participantes do SIGAA, lendo o JSON presente no projeto
+* Atualização da base de dados existente com dados atuais do SIGAA
+
+### Cadastro de Participantes de Turmas do SIGAA (<a href="https://github.com/EngSwCIC/CAMAAR/issues/100" target="_blank">Issue #100</a>) 
+* Admin pode cadastrar participantes ao importar dados
+* Envio de e-mail para definição de senha no primeiro acesso (todos estão sendo enviados para um e-mail pré-definido, "231003406@aluno.unb.br")
+
+### Gerar Relatório e Exportar Resultados de Formulário (<a href="https://github.com/EngSwCIC/CAMAAR/issues/101" target="_blank">Issue #101</a> e <a href="https://github.com/EngSwCIC/CAMAAR/issues/110" target="_blank">Issue #110</a> )
+* Admin pode gerar relatório e exportar resultados de um formulário que ele criou (no formato CSV)
+
+### Gerenciamento de Turmas <a href="https://github.com/EngSwCIC/CAMAAR/issues/106 (" target="_blank">Issue #106 </a>)
+* Admin pode visualizar e gerenciar apenas as turmas do seu departamento
+* Restrição de acesso a turmas de outros departamentos
+
+### Visualização de Formulários (<a href="https://github.com/EngSwCIC/CAMAAR/issues/109" target="_blank">Issue #109</a>)
+* Usuário visualiza formulários não respondidos das turmas em que está matriculado
+
+### Resposta de Formulários (<a href=" https://github.com/EngSwCIC/CAMAAR/issues/99" target="_blank">Issue #99</a>)
+* Usuário responde questionário da turma
