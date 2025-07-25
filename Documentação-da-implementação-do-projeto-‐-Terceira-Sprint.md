@@ -32,7 +32,7 @@ rails db:seed
 
 ---
 
-Para esta sprint, foram terminadas as implementações de todas as issues restantes do projeto. Também foi feita a análise do código usando ABC Score (com a gema rubycritic) e foram refatorados os métodos/classes necessários. Mais testes unitários foram criados para aumentar a cobertura de testes do nosso código (a análise da cobertura foi feita utilizando a gema SimpleCov), além de ser feita a documentação do código através de comentários nos métodos/classes (utilizando RDoc). Foram definidos as versões finais dos testes RSpec/BDD. Segue a documentação:
+Para esta sprint, foram terminadas as implementações de todas as issues restantes do projeto. Também foi feita a análise do código usando ABC Score (com a gema rubycritic) e foram refatorados os métodos/classes necessários. Mais testes unitários foram criados para aumentar a cobertura de testes do nosso código (a análise da cobertura foi feita utilizando a gema SimpleCov), além de ser feita a documentação do código através de comentários nos métodos/classes (utilizando RDoc). Foram definidos as versões finais dos testes RSpec/BDD. A branch desta sprint se chama Sprint-3. Segue a documentação:
 
 
 # Resultados da refatoração
