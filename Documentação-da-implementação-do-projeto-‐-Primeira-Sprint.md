@@ -1,7 +1,7 @@
 # CAMAAR
 Sistema para avaliação de atividades acadêmicas remotas do CIC
 
-A branch utilizada para esta sprint se chama Sprint1.
+A branch utilizada para esta sprint se chama sprint1.
 <h2>💻 Autores</h2>
 
 <table>
