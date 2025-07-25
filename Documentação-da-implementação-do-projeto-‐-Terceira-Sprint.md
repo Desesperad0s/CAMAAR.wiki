@@ -131,3 +131,21 @@ bundle exec cucumber --tags @api --format pretty
 * Suporte a campos customizáveis e questões aninhadas.
 * Salvamento e edição de templates existentes.
 * Visualização prévia do template antes de salvar.
+### Gestão de Formulários
+* Criação de formulários baseados em templates para turmas específicas, somente em turmas associadas ao departamento do admin
+* Seleção de público-alvo (alunos ou professores) para cada formulário
+* Definição de datas de envio e prazos de resposta
+* Visualização de formulários criados e seu status
+### Sistema de Respostas
+* Interface para participantes responderem formulários das turmas matriculadas
+* Visualização de formulários pendentes por usuário
+* Validação de campos obrigatórios antes do envio
+* Salvamento automático das respostas no sistema
+* Controle de acesso baseado na turma que o discente/docente está associado
+### Relatórios e Exportação
+* Geração de relatórios a partir das respostas coletadas
+* Exportação de dados em formato CSV para análise externa
+### Pipeline de CI/CD
+* Configuração automatizada de testes em ambiente Ubuntu.
+* Execução de suíte de testes RSpec.
+* Integração contínua com GitHub Actions para validação de pull requests.
