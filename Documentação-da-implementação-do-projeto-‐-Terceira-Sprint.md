@@ -126,8 +126,39 @@ Onde os admins conseguem importar dados do SIGAA, ir para a tela de administraç
 ![](https://cdn.discordapp.com/attachments/1184653721343369306/1398092434172411964/image.png?ex=68841a8b&is=6882c90b&hm=40c00487d25c8a17d1931bcde56e3db0c60e1d94d3484dfd1103eb600f72427a&)
 
 ### Tela de administração de templates
-Onde os admins conseguem criar criar, editar, ou deletar templates e suas questões. Ao clicar em criar, a tela de criação de templates é aberta.
+Onde os admins conseguem criar criar, editar, ou deletar templates e suas questões. Ao clicar em criar, a tela de criação de templates é aberta e ao editar, a tela de edição de templates é aberta.
 ![](https://media.discordapp.net/attachments/1184653721343369306/1398094297198497792/image.png?ex=68841c47&is=6882cac7&hm=050cd1aa58556141d951d282cc664a2be7fbd0d4d937ba726ba3c643d071761c&=&format=webp&quality=lossless&width=1741&height=864)
+
+
+### Tela de criação de templates
+Onde os admins conseguem criar um template e suas questões.
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398094399350767817/image.png?ex=68841c60&is=6882cae0&hm=9752d8c9d39658044d62ec71ae112c19dcbc71294098df1a468d870d7db7205e&)
+
+### Tela de edição de templates
+Onde os admins conseguem editar um template e suas questões.
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398094594402418769/image.png?ex=68841c8e&is=6882cb0e&hm=32e4ae4a4bf03ab762e173bebd728e5c21e6d1d91bc43a7bf5cddef62334e032&)
+
+### Tela de enviar formulários
+Onde os admins escolhem um template, o público alvo e uma ou mais turmas para as quais formulários serão criados usando aquele template.
+![](https://media.discordapp.net/attachments/1184653721343369306/1398095157538324653/image.png?ex=68841d14&is=6882cb94&hm=5f2a0cecfa677f66a1c1b6b339a0868540aa20343cf33034572a47cfef85e28c&=&format=webp&quality=lossless&width=1743&height=864)
+
+## Fluxo de Professor/Estudante
+
+### Email de redefinição de senha
+Após tentar fazer o login pela primeira vez os usuários receberão um email para definição de senha.
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398100908591677480/WhatsApp_Image_2025-07-24_at_21.14.36_9d5a68c3.jpg?ex=68842270&is=6882d0f0&hm=d224133c8b81f4762fd861d133f1f4ab5de7f4fdd2b44aa3fb4de9e3e9adb831&)
+
+### Tela de definição de senha
+Onde os usuários escolhem sua senha de acesso ao sistema CAMAAR
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398101214138208327/WhatsApp_Image_2025-07-24_at_21.16.53_94736bde.jpg?ex=688422b8&is=6882d138&hm=eb6877f06afb4a5015cdb9e81760147e7506304c9aec0b924aa7e50282c1d534&)
+
+### Tela de formulários disponíveis
+Onde os usuários podem ver os formulários criados e quais eles podem responder
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398101641777119342/WhatsApp_Image_2025-07-24_at_21.29.24_bf1c719e.jpg?ex=6884231e&is=6882d19e&hm=95ee1370dd95b5f8e7fd4a62f2608e2e5db5cd132aefcfadbdd568af556f807d&)
+
+### Tela de resposta de formulário
+Ao clicar em um formulário essa tela abre e o usuário pode responder as questões do formulário
+![](https://cdn.discordapp.com/attachments/1184653721343369306/1398102224181399623/WhatsApp_Image_2025-07-24_at_21.29.22_d5e45946.jpg?ex=688423a9&is=6882d229&hm=12ae1e454c23e7db7d4a9e3d8b16fa4dc59c4cc7a8bc17ec984c6aa36b10daf3&)
 
 
 # Implementação de Features
