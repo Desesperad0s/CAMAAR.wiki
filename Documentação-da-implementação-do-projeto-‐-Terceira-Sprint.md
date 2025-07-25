@@ -201,7 +201,7 @@ Para logar na aplicação, pode-se utilizar os campos de e-mail/senha presentes 
 ### Gerar Relatório e Exportar Resultados de Formulário (<a href="https://github.com/EngSwCIC/CAMAAR/issues/101" target="_blank">Issue #101</a> e <a href="https://github.com/EngSwCIC/CAMAAR/issues/110" target="_blank">Issue #110</a> )
 * Admin pode gerar relatório e exportar resultados de um formulário que ele criou (no formato CSV)
 
-### Gerenciamento de Turmas <a href="https://github.com/EngSwCIC/CAMAAR/issues/106 (" target="_blank">Issue #106 </a>)
+### Gerenciamento de Turmas (<a href="https://github.com/EngSwCIC/CAMAAR/issues/106 (" target="_blank">Issue #106 </a>)
 * Admin pode visualizar e gerenciar apenas as turmas do seu departamento
 * Restrição de acesso a turmas de outros departamentos
 
